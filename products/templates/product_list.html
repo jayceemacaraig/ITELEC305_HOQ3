@@ -1,0 +1,8 @@
+<h1>JAY CEE I. MACARAIG</h1>
+
+<h1>Product List</h1>
+<ol>
+    {% for product in products %}
+    <li>{{ product.name}} - ${{ product.price }}</li>
+    {% endfor %}
+</ol>
